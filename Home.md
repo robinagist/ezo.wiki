@@ -1,1 +1,1 @@
-Welcome to the ezo wiki!
+EZO 0.2 alpha is rolling out mid-June 2018!
