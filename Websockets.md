@@ -2,6 +2,7 @@
 WebSockets work on Geth.  Open geth with a command line something like this:
 
 `geth --dev --rpc  --ws --wsaddr="0.0.0.0" --wsorigins "*"`
+
 remember, on Geth, WebSockets are on port 8546
 
 #### Ganache
