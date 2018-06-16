@@ -4,6 +4,7 @@ Open geth with a command line something like this:
 `geth --dev --rpc  --ws --wsaddr="0.0.0.0" --wsorigins "*"`
 
 Use `ws` or `wss` for your WebSockets url.  
+
 `reminder: on Geth, WebSockets are on port 8546`
 
 #### Ganache
