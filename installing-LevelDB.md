@@ -1,7 +1,13 @@
+## OS/X
+
+brew install leveldb
+
+
+## Ubuntu 16.04
+
 lifted from https://stackinstall.com/how-to-install-leveldb-on-ubuntu-16-04/
 
-
-# compile
+#### compile
 ```
 mkdir -p "$HOME/tmp/tar_gz"
 cd "$HOME/tmp/tar_gz"
@@ -14,7 +20,7 @@ make clean
 make distclean
 make
 ```
-# install
+#### install
 ```
 cd "$HOME/tmp/tar_gz/leveldb-1.20"
 sudo scp -r out-static/lib* out-shared/lib* "/usr/local/lib"
