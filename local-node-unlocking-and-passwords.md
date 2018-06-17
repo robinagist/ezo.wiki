@@ -1,5 +1,5 @@
 
-When using a local node, such as Geth or Parity, the keychain has to be unlocked with a password.  
+When using a local node, such as Geth or Parity, the account in the keychain has to be unlocked with a password before any transactions are successful.
 
 That can be accomplished in one of two ways:
 
